@@ -97,12 +97,6 @@ category = "Layout"
 tagline  = "Virtual desktops"
 
 [[plugins]]
-name     = "hyprscrolling"
-url      = "https://github.com/hyprwm/hyprland-plugins/tree/main/hyprscrolling"
-category = "Layout"
-tagline  = "Scrolling layout for Hyprland"
-
-[[plugins]]
 name     = "hyprRiver"
 url      = "https://github.com/zakk4223/hyprRiver"
 category = "Layout"
@@ -151,6 +145,20 @@ name     = "hypr-darkwindow"
 url      = "https://github.com/micha4w/Hypr-DarkWindow"
 category = "Design"
 tagline  = "Invert window colors"
+
+[[plugins]]
+name     = "hyprexpo"
+url      = "https://github.com/colonelpanic8/hyprexpo"
+category = "Design"
+tagline  = "Zoomed out workspace overview"
+featured = true
+
+[[plugins]]
+name     = "hyprexpo-plus"
+url      = "https://github.com/sandwichfarm/hyprexpo-plus"
+category = "Design"
+tagline  = "HyprExpo with more design customization features and bindable actions"
+featured = true
 
 [[plugins]]
 name     = "hyprexpo"
